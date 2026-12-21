@@ -10,12 +10,12 @@
 <p align="center">
   <img
     height="180em"
-    src="https://github-readme-stats.shion.dev/api?username=abnoam&show_icons=true&bg_color=161b22&title_color=32cd32&icon_color=adff2f&text_color=ffffff&border_color=32cd32"
+    src="https://github-readme-stats.vercel.app/api?username=abnoam&show_icons=true&bg_color=161b22&title_color=32cd32&icon_color=adff2f&text_color=ffffff&border_color=32cd32"
     alt="GitHub Stats"
   />
   <img
     height="180em"
-    src="https://github-readme-stats.shion.dev/api/top-langs/?username=abnoam&layout=compact&bg_color=161b22&title_color=32cd32&text_color=ffffff&border_color=32cd32"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abnoam&layout=compact&bg_color=161b22&title_color=32cd32&text_color=ffffff&border_color=32cd32"
     alt="Top Languages"
   />
 </p>
